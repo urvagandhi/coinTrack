@@ -90,7 +90,7 @@
   },
   "overrides": {
     "postcss-selector-parser": "^6.1.5",
-    "minimatch": "^11.0.3"
+    "minimatch": "^11.0.10"
   },
   "engines": {
     "node": ">=18.17.0",
